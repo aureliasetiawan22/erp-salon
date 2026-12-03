@@ -1,0 +1,84 @@
+
+/* =====================================
+   LUMIÈRE - GLOBAL STYLE
+===================================== */
+
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+
+  color: #451729;
+  background: #f3e9d8;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-smooth: always;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f3e9d8;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3e9d8;
+  color: #451729;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #8d5268;
+  outline-offset: 2px;
+}
+
+/* Warna utama aplikasi */
+
+:root {
+  --cream: #f3e9d8;
+  --maroon: #451729;
+  --maroon-light: #6b3047;
+  --text-dark: #302323;
+  --border: #776d62;
+  --white-cream: #fff8ef;
+  --soft-pink: #f2ded2;
+}
